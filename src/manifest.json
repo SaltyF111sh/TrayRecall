@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "TrayRecall · 浏览器标签",
+  "description": "在你保存桌面时，将普通窗口中的 http 和 https 标签交给本机 TrayRecall。",
+  "version": "1.0.0",
+  "permissions": ["nativeMessaging", "tabs"],
+  "incognito": "not_allowed",
+  "icons": {"128": "TrayRecall.png"},
+  "action": {"default_title": "重新连接 TrayRecall"},
+  "background": {"service_worker": "tabs.js"},
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAw8PmgJjKhIcZFqU9y4ZymNc/3d5M+MTow27g5tuvIBfqScttUx1ZSpgcNHIKmfWKU926NIGF2Q7lD1LdhjIU0eOLn937+LGY8g7oiSgTz+V99kJb0tQNOci1dQye9w0yoAjPUd3CoQSGlM+zKWN59IHA75uLFWcsh0CnMEvr5s71kf7gI7wV0QHvR7SgyKJiGC9N9gKYBQaF5lnvdaKVgTVYEfFwHTYfcdfRc3yL5+cyeL67YtSrOUw2NqjBrGLSYxMv0IrF6aORAvI5WYnoUNWflShJLnlqbt5JxSTpFT6HfmhA+2sCywcbKJZnVgznC1CeDeRpLrh1KA1N0cLnQQIDAQAB"
+}
+
